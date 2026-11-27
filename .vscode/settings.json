@@ -1,0 +1,7 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "sonarlint.connectedMode.project": {
+        "connectionId": "ceiabdribera",
+        "projectKey": "CEIABDRibera_DAW1_26_27_PROGRAMACION"
+    }
+}
