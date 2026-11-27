@@ -1,3 +1,5 @@
+package com;
+
 public class Alumno {
     private String nombre;
     private String Apellido1;
@@ -8,6 +10,7 @@ public class Alumno {
     private String asignatura2;
     private double nota1;
     private double nota2;
+    private int edad;
 
 
     public Alumno(String nombre, String apellido1, String apellido2, 
